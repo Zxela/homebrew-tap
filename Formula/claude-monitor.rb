@@ -1,30 +1,30 @@
 class ClaudeMonitor < Formula
   desc "Real-time observability dashboard for Claude Code sessions"
   homepage "https://github.com/Zxela/claude-monitor"
-  version "3.9.2"
+  version "3.9.3"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Zxela/claude-monitor/releases/download/v#{version}/claude-monitor-darwin-amd64.tar.gz"
-      sha256 "f5cee89b68607b3f1742719f477f366725684ad082d598e5bedda86cda9ec0da"
+      sha256 "8a7d560b8233fa1d6f99ceaf831245a64ecfc0c59c0713ab2ba00000509ce101"
     end
 
     on_arm do
       url "https://github.com/Zxela/claude-monitor/releases/download/v#{version}/claude-monitor-darwin-arm64.tar.gz"
-      sha256 "cfaaae39993dc75115f615f2f97001e3bd75a2e86272cc3100c25782a422c59f"
+      sha256 "6595ae940f948e7ffa44eb7ac3f1998b5a48833b450162f79825a9f0a4ee47d9"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Zxela/claude-monitor/releases/download/v#{version}/claude-monitor-linux-amd64.tar.gz"
-      sha256 "f8e6061ed6d0c05d4e127fb557aeada0d1a93230aa8223d1646e4812b4f8b232"
+      sha256 "86f257e3dd24cd82e953c525e8e6f76c4e24d8a920c412da91b2d7670935c662"
     end
 
     on_arm do
       url "https://github.com/Zxela/claude-monitor/releases/download/v#{version}/claude-monitor-linux-arm64.tar.gz"
-      sha256 "b9b156954d84ce2267e673a5d1bda0b729ab678de7dbd3c465e99cf8574e00e2"
+      sha256 "3b5f7b4be4fd5f97e0b3c7d34810ff7055f52559f416f86b9a2187c5f4710f67"
     end
   end
 
